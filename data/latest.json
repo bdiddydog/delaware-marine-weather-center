@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T00:01:40.785605+00:00",
+  "checked_at_utc": "2026-12-17T05:48:17.419471+00:00",
   "zones": {
     "ANZ430": {
       "source": "https://api.weather.gov/zones/forecast/ANZ430/forecast",
@@ -260,13 +260,13 @@
     "ANZ630": {
       "source": "https://api.weather.gov/zones/forecast/ANZ630/forecast",
       "ok": true,
-      "issued": "2026-12-16T18:51:00-05:00",
-      "updated": "2026-12-16T18:51:00-05:00",
+      "issued": "2026-12-16T21:53:00-05:00",
+      "updated": "2026-12-16T21:53:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NW winds 20 to 25 kt with gusts up to 30 kt, diminishing to 5 to 10 kt. Waves 2 to 3 ft, subsiding to 1 to 2 ft."
+          "name": "Overnight",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt, diminishing to 5 to 10 kt. Waves 2 to 3 ft, subsiding to 1 to 2 ft."
         },
         {
           "number": 2,
@@ -314,12 +314,12 @@
     "ANZ631": {
       "source": "https://api.weather.gov/zones/forecast/ANZ631/forecast",
       "ok": true,
-      "issued": "2026-12-16T18:51:00-05:00",
-      "updated": "2026-12-16T18:51:00-05:00",
+      "issued": "2026-12-16T21:53:00-05:00",
+      "updated": "2026-12-16T21:53:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
+          "name": "Overnight",
           "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt, diminishing to 5 to 10 kt. Waves 2 to 3 ft, subsiding to 1 to 2 ft."
         },
         {
@@ -368,12 +368,12 @@
     "ANZ632": {
       "source": "https://api.weather.gov/zones/forecast/ANZ632/forecast",
       "ok": true,
-      "issued": "2026-12-16T18:51:00-05:00",
-      "updated": "2026-12-16T18:51:00-05:00",
+      "issued": "2026-12-16T21:53:00-05:00",
+      "updated": "2026-12-16T21:53:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
+          "name": "Overnight",
           "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt, diminishing to 5 to 10 kt. Waves 2 to 3 ft, subsiding to 1 to 2 ft."
         },
         {
@@ -433,7 +433,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 16 23 30 290 13.0 17.0    MM    MM    MM  MM 1020.3   7.9  13.4   0.7   MM   MM    MM"
+      "latest": "2026 12 17 05 10 260 10.0 13.0    MM    MM    MM  MM 1024.2   6.3  13.4  -1.0   MM   MM    MM"
     },
     "44014": {
       "ok": true,
@@ -442,7 +442,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 16 23 20  MM   MM   MM   2.2     6   5.3 290     MM    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 17 05 10  MM   MM   MM   1.7     7   5.2 356     MM    MM    MM    MM   MM   MM    MM"
     },
     "44025": {
       "ok": true,
@@ -451,7 +451,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 16 23 10  MM   MM   MM   3.5     7   6.1 283     MM    MM  12.1    MM   MM   MM    MM"
+      "latest": "2026 12 17 04 40  MM   MM   MM   2.7     7   5.5 287     MM    MM  12.0    MM   MM   MM    MM"
     },
     "LWSD1": {
       "ok": true,
@@ -460,7 +460,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 16 23 00 280  7.7 10.8    MM    MM    MM  MM 1019.9   7.0  10.8    MM   MM +5.0    MM"
+      "latest": "2026 12 17 05 00 260  4.1  6.2    MM    MM    MM  MM 1024.5   4.0  10.5    MM   MM +1.6    MM"
     }
   },
   "marine_alerts": {
@@ -468,10 +468,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Gale Warning",
-          "headline": "Gale Warning issued December 16 at 1:30PM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
-          "severity": "Moderate",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "event": "Small Craft Advisory",
+          "headline": "Small Craft Advisory issued December 17 at 12:04AM EST until December 17 at 3:00AM EST by NWS Mount Holly NJ",
+          "severity": "Minor",
+          "expires": "2026-12-17T03:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -481,10 +481,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Gale Warning",
-          "headline": "Gale Warning issued December 16 at 1:30PM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
-          "severity": "Moderate",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "event": "Small Craft Advisory",
+          "headline": "Small Craft Advisory issued December 17 at 12:04AM EST until December 17 at 3:00AM EST by NWS Mount Holly NJ",
+          "severity": "Minor",
+          "expires": "2026-12-17T03:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -494,10 +494,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Gale Warning",
-          "headline": "Gale Warning issued December 16 at 1:30PM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
-          "severity": "Moderate",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "event": "Small Craft Advisory",
+          "headline": "Small Craft Advisory issued December 17 at 12:04AM EST until December 17 at 9:00AM EST by NWS Mount Holly NJ",
+          "severity": "Minor",
+          "expires": "2026-12-17T09:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -507,10 +507,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Gale Warning",
-          "headline": "Gale Warning issued December 16 at 1:30PM EST until December 16 at 10:00PM EST by NWS Mount Holly NJ",
-          "severity": "Moderate",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "event": "Small Craft Advisory",
+          "headline": "Small Craft Advisory issued December 17 at 12:04AM EST until December 17 at 9:00AM EST by NWS Mount Holly NJ",
+          "severity": "Minor",
+          "expires": "2026-12-17T09:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -521,9 +521,9 @@
       "items": [
         {
           "event": "Small Craft Advisory",
-          "headline": "Small Craft Advisory issued December 16 at 6:41PM EST until December 16 at 10:00PM EST by NWS Wakefield VA",
+          "headline": "Small Craft Advisory issued December 16 at 9:48PM EST until December 17 at 1:00AM EST by NWS Wakefield VA",
           "severity": "Minor",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "expires": "2026-12-17T01:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -534,9 +534,9 @@
       "items": [
         {
           "event": "Small Craft Advisory",
-          "headline": "Small Craft Advisory issued December 16 at 6:41PM EST until December 16 at 10:00PM EST by NWS Wakefield VA",
+          "headline": "Small Craft Advisory issued December 16 at 9:48PM EST until December 17 at 1:00AM EST by NWS Wakefield VA",
           "severity": "Minor",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "expires": "2026-12-17T01:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -547,9 +547,9 @@
       "items": [
         {
           "event": "Small Craft Advisory",
-          "headline": "Small Craft Advisory issued December 16 at 6:41PM EST until December 16 at 10:00PM EST by NWS Wakefield VA",
+          "headline": "Small Craft Advisory issued December 16 at 9:48PM EST until December 17 at 1:00AM EST by NWS Wakefield VA",
           "severity": "Minor",
-          "expires": "2026-12-16T22:00:00-05:00",
+          "expires": "2026-12-17T01:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
