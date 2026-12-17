@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T12:58:27.881215+00:00",
+  "checked_at_utc": "2026-12-17T19:44:04.628939+00:00",
   "zones": {
     "ANZ430": {
       "source": "https://api.weather.gov/zones/forecast/ANZ430/forecast",
@@ -240,18 +240,18 @@
     "ANZ630": {
       "source": "https://api.weather.gov/zones/forecast/ANZ630/forecast",
       "ok": true,
-      "issued": "2026-12-17T05:47:00-05:00",
-      "updated": "2026-12-17T05:47:00-05:00",
+      "issued": "2026-12-17T13:19:00-05:00",
+      "updated": "2026-12-17T13:19:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "detailedForecast": "NW winds 5 kt, becoming S with gusts up to 15 kt late this morning and afternoon. Waves 1 to 2 ft."
+          "name": "This Afternoon",
+          "detailedForecast": "S winds 5 to 10 kt with gusts up to 15 kt. Waves 1 to 2 ft."
         },
         {
           "number": 2,
           "name": "Tonight",
-          "detailedForecast": "SW winds 5 to 10 kt. Gusts up to 15 kt early in the evening, then 15 kt late. Waves 1 to 2 ft."
+          "detailedForecast": "SW winds 5 to 10 kt with gusts up to 15 kt. Waves 1 to 2 ft."
         },
         {
           "number": 3,
@@ -261,37 +261,37 @@
         {
           "number": 4,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Waves 1 to 2 ft."
+          "detailedForecast": "N winds 10 to 15 kt with gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
           "number": 5,
           "name": "Sat",
-          "detailedForecast": "N winds 5 to 10 kt with gusts up to 15 kt. Waves 1 to 2 ft."
+          "detailedForecast": "N winds 10 to 15 kt. Waves 1 to 2 ft."
         },
         {
           "number": 6,
           "name": "Sat Night",
-          "detailedForecast": "N winds 5 to 10 kt with gusts up to 15 kt. Waves around 2 ft."
+          "detailedForecast": "N winds 10 to 15 kt, diminishing to 5 to 10 kt after midnight. Waves around 2 ft."
         },
         {
           "number": 7,
           "name": "Sun",
-          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt. Waves 1 to 2 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming SW with gusts up to 15 kt in the afternoon. Waves 1 to 2 ft."
         },
         {
           "number": 8,
           "name": "Sun Night",
-          "detailedForecast": "W winds 15 to 20 kt, diminishing to 10 to 15 kt after midnight. Gusts up to 25 kt. Waves around 2 ft."
+          "detailedForecast": "SW winds 10 to 15 kt. Waves around 2 ft."
         },
         {
           "number": 9,
           "name": "Mon",
-          "detailedForecast": "W winds 10 to 15 kt, diminishing to 5 to 10 kt in the afternoon. Gusts up to 20 kt. Waves 1 to 2 ft."
+          "detailedForecast": "W winds 5 to 10 kt. Waves 1 to 2 ft."
         },
         {
           "number": 10,
           "name": "Mon Night",
-          "detailedForecast": "SW winds 5 to 10 kt. Waves 1 foot."
+          "detailedForecast": "W winds 5 kt, becoming SE after midnight. Waves 1 foot."
         }
       ],
       "forecast": null
@@ -299,18 +299,18 @@
     "ANZ631": {
       "source": "https://api.weather.gov/zones/forecast/ANZ631/forecast",
       "ok": true,
-      "issued": "2026-12-17T05:47:00-05:00",
-      "updated": "2026-12-17T05:47:00-05:00",
+      "issued": "2026-12-17T13:19:00-05:00",
+      "updated": "2026-12-17T13:19:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "detailedForecast": "N winds 5 kt, becoming S with gusts up to 15 kt late this morning and afternoon. Waves 1 to 2 ft."
+          "name": "This Afternoon",
+          "detailedForecast": "S winds 5 to 10 kt. Gusts up to 15 kt early. Waves 1 to 2 ft."
         },
         {
           "number": 2,
           "name": "Tonight",
-          "detailedForecast": "SW winds 5 to 10 kt. Gusts up to 15 kt late. Waves 1 to 2 ft."
+          "detailedForecast": "SW winds 5 to 10 kt. Gusts up to 15 kt late in the evening, then 15 kt late. Waves 1 to 2 ft."
         },
         {
           "number": 3,
@@ -320,7 +320,7 @@
         {
           "number": 4,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Waves 1 to 2 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
           "number": 5,
@@ -335,22 +335,22 @@
         {
           "number": 7,
           "name": "Sun",
-          "detailedForecast": "W winds 10 to 15 kt. Waves 1 foot."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming SW with gusts up to 15 kt in the afternoon. Waves 1 foot."
         },
         {
           "number": 8,
           "name": "Sun Night",
-          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt. Waves 1 to 2 ft."
+          "detailedForecast": "SW winds 10 to 15 kt. Waves 1 to 2 ft."
         },
         {
           "number": 9,
           "name": "Mon",
-          "detailedForecast": "W winds 5 to 10 kt. Gusts up to 15 kt in the morning. Waves 1 to 2 ft."
+          "detailedForecast": "W winds 5 to 10 kt. Waves 1 to 2 ft."
         },
         {
           "number": 10,
           "name": "Mon Night",
-          "detailedForecast": "S winds 5 to 10 kt. Waves 1 foot."
+          "detailedForecast": "SW winds 5 kt, becoming SE after midnight. Waves 1 foot."
         }
       ],
       "forecast": null
@@ -358,18 +358,18 @@
     "ANZ632": {
       "source": "https://api.weather.gov/zones/forecast/ANZ632/forecast",
       "ok": true,
-      "issued": "2026-12-17T05:47:00-05:00",
-      "updated": "2026-12-17T05:47:00-05:00",
+      "issued": "2026-12-17T13:19:00-05:00",
+      "updated": "2026-12-17T13:19:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "detailedForecast": "N winds 5 kt, becoming SE late this morning, then becoming S with gusts up to 15 kt this afternoon. Waves 1 to 2 ft."
+          "name": "This Afternoon",
+          "detailedForecast": "S winds 5 to 10 kt. Waves 1 to 2 ft."
         },
         {
           "number": 2,
           "name": "Tonight",
-          "detailedForecast": "SW winds 5 to 10 kt, becoming W with gusts up to 15 kt late. Waves 1 to 2 ft. A chance of showers in the late evening and early morning."
+          "detailedForecast": "SW winds 5 to 10 kt. Gusts up to 15 kt late. Waves 1 to 2 ft."
         },
         {
           "number": 3,
@@ -379,7 +379,7 @@
         {
           "number": 4,
           "name": "Fri Night",
-          "detailedForecast": "N winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Waves 1 to 2 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
           "number": 5,
@@ -394,22 +394,22 @@
         {
           "number": 7,
           "name": "Sun",
-          "detailedForecast": "W winds 10 to 15 kt. Waves 2 to 3 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming W in the afternoon. Gusts up to 15 kt. Waves 2 to 3 ft."
         },
         {
           "number": 8,
           "name": "Sun Night",
-          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt. Waves around 2 ft."
+          "detailedForecast": "SW winds 10 to 15 kt. Waves around 2 ft."
         },
         {
           "number": 9,
           "name": "Mon",
-          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt, diminishing to 5 to 10 kt in the afternoon. Waves 1 to 2 ft."
+          "detailedForecast": "W winds 5 to 10 kt. Gusts up to 15 kt in the morning. Waves 1 to 2 ft."
         },
         {
           "number": 10,
           "name": "Mon Night",
-          "detailedForecast": "SW winds 5 to 10 kt. Waves 1 foot."
+          "detailedForecast": "SW winds 5 kt, becoming S after midnight. Waves 1 foot."
         }
       ],
       "forecast": null
@@ -428,7 +428,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 17 12 30 310  7.0  9.0    MM    MM    MM  MM 1028.2   5.2  13.0  -1.7   MM   MM    MM"
+      "latest": "2026 12 17 19 10 200  5.0  8.0    MM    MM    MM  MM 1024.6   6.5  12.9  -1.0   MM   MM    MM"
     },
     "44014": {
       "ok": true,
@@ -437,7 +437,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 17 12 30  MM   MM   MM    MM    MM    MM  MM     MM    MM  17.4    MM   MM   MM    MM"
+      "latest": "2026 12 17 19 00  MM   MM   MM    MM    MM    MM  MM     MM    MM  17.3    MM   MM   MM    MM"
     },
     "44025": {
       "ok": true,
@@ -446,7 +446,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 17 12 10  MM   MM   MM   1.5    10   4.9 140     MM    MM  11.8    MM   MM   MM    MM"
+      "latest": "2026 12 17 18 40  MM   MM   MM   1.0    11   5.1 123     MM    MM  11.9    MM   MM   MM    MM"
     },
     "LWSD1": {
       "ok": true,
@@ -455,7 +455,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 17 12 18 270  3.6  4.1    MM    MM    MM  MM 1028.4   2.2  10.2    MM   MM   MM    MM"
+      "latest": "2026 12 17 18 54 160  3.6  6.2    MM    MM    MM  MM 1024.3   7.3   9.7    MM   MM   MM    MM"
     }
   },
   "marine_alerts": {
