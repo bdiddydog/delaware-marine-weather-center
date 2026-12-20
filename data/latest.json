@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T12:09:35.713368+00:00",
+  "checked_at_utc": "2026-12-20T17:18:32.425499+00:00",
   "zones": {
     "ANZ430": {
       "source": "https://api.weather.gov/zones/forecast/ANZ430/forecast",
@@ -240,13 +240,13 @@
     "ANZ630": {
       "source": "https://api.weather.gov/zones/forecast/ANZ630/forecast",
       "ok": true,
-      "issued": "2026-12-20T07:00:00-05:00",
-      "updated": "2026-12-20T07:00:00-05:00",
+      "issued": "2026-12-20T11:32:00-05:00",
+      "updated": "2026-12-20T11:32:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "detailedForecast": "NW winds 10 to 15 kt, becoming W 5 to 10 kt late this morning and early afternoon, then becoming SW 10 to 15 kt late. Waves 1 to 2 ft."
+          "name": "Rest Of Today",
+          "detailedForecast": "SW winds 10 to 15 kt with gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
           "number": 2,
@@ -299,13 +299,13 @@
     "ANZ631": {
       "source": "https://api.weather.gov/zones/forecast/ANZ631/forecast",
       "ok": true,
-      "issued": "2026-12-20T07:00:00-05:00",
-      "updated": "2026-12-20T07:00:00-05:00",
+      "issued": "2026-12-20T11:32:00-05:00",
+      "updated": "2026-12-20T11:32:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "detailedForecast": "NW winds 10 to 15 kt, becoming W 5 to 10 kt late this morning and early afternoon, then becoming SW 10 to 15 kt late. Waves 1 to 2 ft."
+          "name": "Rest Of Today",
+          "detailedForecast": "SW winds 10 to 15 kt with gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
           "number": 2,
@@ -358,13 +358,13 @@
     "ANZ632": {
       "source": "https://api.weather.gov/zones/forecast/ANZ632/forecast",
       "ok": true,
-      "issued": "2026-12-20T07:00:00-05:00",
-      "updated": "2026-12-20T07:00:00-05:00",
+      "issued": "2026-12-20T11:32:00-05:00",
+      "updated": "2026-12-20T11:32:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Today",
-          "detailedForecast": "NW winds 10 to 15 kt, becoming W 5 to 10 kt late this morning and early afternoon, then becoming SW 10 to 15 kt late. Waves 1 to 2 ft."
+          "name": "Rest Of Today",
+          "detailedForecast": "W winds 5 to 10 kt, becoming SW 10 to 15 kt late. Gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
           "number": 2,
@@ -428,7 +428,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 20 11 40 340  9.0 11.0    MM    MM    MM  MM 1017.0    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 20 16 40 270  6.0  8.0    MM    MM    MM  MM 1017.2    MM    MM    MM   MM   MM    MM"
     },
     "44014": {
       "ok": true,
@@ -437,7 +437,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 20 11 40  MM   MM   MM    MM    MM    MM  MM     MM    MM  15.8    MM   MM   MM    MM"
+      "latest": "2026 12 20 16 50  MM   MM   MM   2.0     6   5.3   9     MM    MM  16.2    MM   MM   MM    MM"
     },
     "44025": {
       "ok": true,
@@ -446,7 +446,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 20 11 10  MM   MM   MM   1.1    11   4.3 122     MM    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 20 16 10  MM   MM   MM   0.8    11   4.5 134     MM    MM    MM    MM   MM   MM    MM"
     },
     "LWSD1": {
       "ok": true,
@@ -455,7 +455,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 20 11 30 350  5.7  7.2    MM    MM    MM  MM 1017.7   3.5   7.8    MM   MM   MM    MM"
+      "latest": "2026 12 20 16 48 260  5.7  7.2    MM    MM    MM  MM     MM    MM    MM    MM   MM   MM    MM"
     }
   },
   "marine_alerts": {
