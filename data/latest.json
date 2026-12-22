@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T22:37:24.052525+00:00",
+  "checked_at_utc": "2026-12-22T06:41:27.942875+00:00",
   "zones": {
     "ANZ430": {
       "source": "https://api.weather.gov/zones/forecast/ANZ430/forecast",
@@ -260,13 +260,13 @@
     "ANZ630": {
       "source": "https://api.weather.gov/zones/forecast/ANZ630/forecast",
       "ok": true,
-      "issued": "2026-12-21T16:11:00-05:00",
-      "updated": "2026-12-21T16:11:00-05:00",
+      "issued": "2026-12-21T19:09:00-05:00",
+      "updated": "2026-12-21T19:09:00-05:00",
       "periods": [
         {
           "number": 1,
           "name": "Tonight",
-          "detailedForecast": "N winds 5 to 10 kt, becoming NE with gusts up to 15 kt late. Waves 1 to 2 ft."
+          "detailedForecast": "N winds 5 to 10 kt. Gusts up to 15 kt late. Waves 1 to 2 ft."
         },
         {
           "number": 2,
@@ -314,13 +314,13 @@
     "ANZ631": {
       "source": "https://api.weather.gov/zones/forecast/ANZ631/forecast",
       "ok": true,
-      "issued": "2026-12-21T16:11:00-05:00",
-      "updated": "2026-12-21T16:11:00-05:00",
+      "issued": "2026-12-21T19:09:00-05:00",
+      "updated": "2026-12-21T19:09:00-05:00",
       "periods": [
         {
           "number": 1,
           "name": "Tonight",
-          "detailedForecast": "NW winds 5 kt, becoming NE with gusts up to 15 kt after midnight. Waves 1 to 2 ft."
+          "detailedForecast": "W winds 5 kt, becoming N with gusts up to 15 kt late this evening and overnight. Waves 1 to 2 ft."
         },
         {
           "number": 2,
@@ -368,8 +368,8 @@
     "ANZ632": {
       "source": "https://api.weather.gov/zones/forecast/ANZ632/forecast",
       "ok": true,
-      "issued": "2026-12-21T16:11:00-05:00",
-      "updated": "2026-12-21T16:11:00-05:00",
+      "issued": "2026-12-21T19:09:00-05:00",
+      "updated": "2026-12-21T19:09:00-05:00",
       "periods": [
         {
           "number": 1,
@@ -423,7 +423,15 @@
   "alerts": {
     "ok": true,
     "source": "https://api.weather.gov/alerts/active?area=DE",
-    "items": []
+    "items": [
+      {
+        "event": "Flood Watch",
+        "headline": "Flood Watch issued December 22 at 1:37AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+        "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
+        "expires": "2026-12-22T16:00:00-05:00",
+        "url": "http://www.weather.gov"
+      }
+    ]
   },
   "buoys": {
     "44009": {
@@ -433,7 +441,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 21 22 10 260  5.0  6.0    MM    MM    MM  MM 1014.8    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 22 06 10 330  7.0  8.0    MM    MM    MM  MM 1020.9    MM    MM    MM   MM   MM    MM"
     },
     "44014": {
       "ok": true,
@@ -442,7 +450,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 21 22 10  MM   MM   MM    MM    MM    MM  MM     MM    MM  14.5    MM   MM   MM    MM"
+      "latest": "2026 12 22 06 00  MM   MM   MM    MM    MM    MM  MM     MM    MM  13.7    MM   MM   MM    MM"
     },
     "44025": {
       "ok": true,
@@ -451,7 +459,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 21 21 40  MM   MM   MM   1.6     7   4.8 203     MM    MM  11.2    MM   MM   MM    MM"
+      "latest": "2026 12 22 05 40  MM   MM   MM   1.5     5   4.5 297     MM    MM    MM    MM   MM   MM    MM"
     },
     "LWSD1": {
       "ok": true,
@@ -460,28 +468,60 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 21 21 48 270  3.6  4.6    MM    MM    MM  MM     MM    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 22 06 00 330  5.7  6.7    MM    MM    MM  MM 1020.7   9.6   8.1    MM   MM +1.8    MM"
     }
   },
   "marine_alerts": {
     "ANZ430": {
       "ok": true,
-      "items": [],
+      "items": [
+        {
+          "event": "Gale Watch",
+          "headline": "Gale Watch issued December 22 at 1:36AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+          "severity": "Moderate",
+          "expires": "2026-12-22T16:00:00-05:00",
+          "url": "http://www.weather.gov"
+        }
+      ],
       "source": "https://api.weather.gov/alerts/active?zone=ANZ430"
     },
     "ANZ431": {
       "ok": true,
-      "items": [],
+      "items": [
+        {
+          "event": "Gale Watch",
+          "headline": "Gale Watch issued December 22 at 1:36AM EST until December 24 at 3:00PM EST by NWS Mount Holly NJ",
+          "severity": "Moderate",
+          "expires": "2026-12-22T16:00:00-05:00",
+          "url": "http://www.weather.gov"
+        }
+      ],
       "source": "https://api.weather.gov/alerts/active?zone=ANZ431"
     },
     "ANZ454": {
       "ok": true,
-      "items": [],
+      "items": [
+        {
+          "event": "Gale Watch",
+          "headline": "Gale Watch issued December 22 at 1:36AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+          "severity": "Moderate",
+          "expires": "2026-12-22T16:00:00-05:00",
+          "url": "http://www.weather.gov"
+        }
+      ],
       "source": "https://api.weather.gov/alerts/active?zone=ANZ454"
     },
     "ANZ455": {
       "ok": true,
-      "items": [],
+      "items": [
+        {
+          "event": "Gale Watch",
+          "headline": "Gale Watch issued December 22 at 1:36AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+          "severity": "Moderate",
+          "expires": "2026-12-22T16:00:00-05:00",
+          "url": "http://www.weather.gov"
+        }
+      ],
       "source": "https://api.weather.gov/alerts/active?zone=ANZ455"
     },
     "ANZ630": {
