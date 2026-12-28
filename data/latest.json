@@ -1,64 +1,59 @@
 {
-  "checked_at_utc": "2026-12-28T01:03:01.843560+00:00",
+  "checked_at_utc": "2026-12-28T11:24:08.809470+00:00",
   "zones": {
     "ANZ430": {
       "source": "https://api.weather.gov/zones/forecast/ANZ430/forecast",
       "ok": true,
-      "issued": "2026-12-27T20:00:00-05:00",
-      "updated": "2026-12-27T20:00:00-05:00",
+      "issued": "2026-12-28T04:01:00-05:00",
+      "updated": "2026-12-28T04:01:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 10 to 15 kt with gusts up to 20 kt, increasing to 25 to 30 kt with gusts up to 40 kt. Seas 1 to 2 ft, building to 2 to 3 ft after midnight. Wave Detail: E 1 foot at 3 seconds, becoming NE 3 ft at 3 seconds. A slight chance of rain early this evening, then rain late this evening and overnight."
+          "name": "Today",
+          "detailedForecast": "NE winds 30 to 40 kt, becoming N 25 to 30 kt this afternoon. Seas 3 to 5 ft. Wave Detail: N 4 ft at 4 seconds. Rain."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "NE winds 30 to 35 kt with gusts up to 50 kt, becoming N 25 to 35 kt in the afternoon. Seas 3 to 5 ft. Wave Detail: NE 4 ft at 4 seconds. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 25 to 35 kt. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 4 seconds and SE 1 foot at 10 seconds. Rain in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 25 to 35 kt. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 4 seconds and SE 2 ft at 10 seconds. Rain likely, mainly in the evening."
+          "name": "Tue",
+          "detailedForecast": "W winds 15 to 20 kt, diminishing to 10 to 15 kt in the afternoon. Seas 2 to 3 ft. Wave Detail: NW 3 ft at 4 seconds."
         },
         {
           "number": 4,
-          "name": "Tue",
-          "detailedForecast": "W winds 15 to 20 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt in the afternoon. Seas 2 to 4 ft. Wave Detail: W 3 ft at 4 seconds."
+          "name": "Tue Night",
+          "detailedForecast": "W winds 5 to 10 kt, becoming NW 15 to 20 kt after midnight. Seas 1 foot or less, then around 2 ft after midnight. Wave Detail: W 1 foot at 2 seconds, becoming NW 2 ft at 3 seconds. A chance of rain."
         },
         {
           "number": 5,
-          "name": "Tue Night",
-          "detailedForecast": "W winds 10 to 15 kt, increasing to 15 to 20 kt after midnight. Seas 1 to 2 ft. Wave Detail: W 2 ft at 3 seconds."
+          "name": "Wed",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Seas around 2 ft. Wave Detail: NW 2 ft at 3 seconds."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "W winds 15 to 20 kt with gusts up to 25 kt. Seas around 2 ft. Wave Detail: NW 2 ft at 3 seconds."
+          "name": "Wed Night",
+          "detailedForecast": "NW winds 10 to 15 kt. Seas around 2 ft in the evening, then 1 foot or less. Wave Detail: NW 2 ft at 3 seconds, becoming NW 1 foot at 2 seconds."
         },
         {
           "number": 7,
-          "name": "Wed Night",
-          "detailedForecast": "W winds 10 to 15 kt. Seas around 2 ft."
+          "name": "Thu",
+          "detailedForecast": "NW winds 5 to 10 kt. Seas 1 foot or less."
         },
         {
           "number": 8,
-          "name": "Thu",
-          "detailedForecast": "W winds 5 to 10 kt. Seas 1 foot or less."
-        },
-        {
-          "number": 9,
           "name": "Thu Night",
           "detailedForecast": "W winds around 5 kt. Seas 1 foot or less."
         },
         {
-          "number": 10,
+          "number": 9,
           "name": "Fri",
           "detailedForecast": "W winds around 5 kt. Seas 1 foot or less."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Fri Night",
           "detailedForecast": "NW winds 5 to 10 kt. Seas 1 foot or less."
         }
@@ -68,63 +63,58 @@
     "ANZ431": {
       "source": "https://api.weather.gov/zones/forecast/ANZ431/forecast",
       "ok": true,
-      "issued": "2026-12-27T20:00:00-05:00",
-      "updated": "2026-12-27T20:00:00-05:00",
+      "issued": "2026-12-28T04:01:00-05:00",
+      "updated": "2026-12-28T04:01:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 10 to 15 kt with gusts up to 20 kt, increasing to 25 to 30 kt with gusts up to 40 kt. Seas 1 to 2 ft, building to 2 to 4 ft after midnight. Wave Detail: E 2 ft at 9 seconds, becoming NE 4 ft at 5 seconds. A chance of rain early this evening, then rain late this evening and overnight."
+          "name": "Today",
+          "detailedForecast": "NE winds 30 to 40 kt, becoming N 30 to 35 kt late. Seas 4 to 6 ft. Wave Detail: N 5 ft at 4 seconds and SE 4 ft at 9 seconds. Rain until late afternoon, then rain likely late."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "NE winds 30 to 40 kt with gusts up to 50 kt, becoming N 25 to 35 kt in the afternoon. Seas 3 to 5 ft, building to 5 to 7 ft in the afternoon. Wave Detail: NE 5 ft at 5 seconds, becoming NE 6 ft at 7 seconds and NW 2 ft at 3 seconds. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 30 to 35 kt, becoming W 25 to 30 kt after midnight. Seas 4 to 6 ft. Wave Detail: NW 5 ft at 5 seconds and SE 3 ft at 10 seconds. Rain in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 30 to 35 kt, diminishing to 25 to 30 kt after midnight. Seas 4 to 6 ft. Wave Detail: NW 5 ft at 5 seconds and SE 4 ft at 10 seconds. Rain likely in the evening."
+          "name": "Tue",
+          "detailedForecast": "W winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt in the afternoon. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 5 seconds and SE 2 ft at 11 seconds."
         },
         {
           "number": 4,
-          "name": "Tue",
-          "detailedForecast": "W winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt in the afternoon. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 5 seconds and SE 2 ft at 10 seconds."
+          "name": "Tue Night",
+          "detailedForecast": "W winds 5 to 10 kt, becoming NW 15 to 20 kt with gusts up to 25 kt after midnight. Seas 2 to 3 ft. Wave Detail: NW 2 ft at 3 seconds and SE 2 ft at 11 seconds. A chance of rain."
         },
         {
           "number": 5,
-          "name": "Tue Night",
-          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt, increasing to 20 to 25 kt with gusts up to 30 kt after midnight. Seas 2 to 3 ft. Wave Detail: W 3 ft at 4 seconds and SE 2 ft at 11 seconds. A chance of rain in the evening."
+          "name": "Wed",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Seas 2 to 3 ft. Wave Detail: NW 3 ft at 4 seconds and SE 1 foot at 10 seconds."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "W winds 20 to 25 kt, diminishing to 15 to 20 kt in the afternoon. Seas 2 to 4 ft. Wave Detail: NW 3 ft at 4 seconds and SE 1 foot at 10 seconds."
+          "name": "Wed Night",
+          "detailedForecast": "NW winds 10 to 15 kt with gusts up to 20 kt. Seas 2 to 3 ft. Wave Detail: NW 2 ft at 4 seconds and SE 1 foot at 9 seconds."
         },
         {
           "number": 7,
-          "name": "Wed Night",
-          "detailedForecast": "NW winds 10 to 15 kt with gusts up to 20 kt. Seas 2 to 3 ft."
+          "name": "Thu",
+          "detailedForecast": "NW winds 10 to 15 kt, diminishing to 5 to 10 kt in the afternoon. Seas around 2 ft."
         },
         {
           "number": 8,
-          "name": "Thu",
-          "detailedForecast": "NW winds 10 to 15 kt, becoming W 5 to 10 kt in the afternoon. Seas around 2 ft."
+          "name": "Thu Night",
+          "detailedForecast": "W winds around 5 kt. Seas around 2 ft in the evening, then 1 foot or less."
         },
         {
           "number": 9,
-          "name": "Thu Night",
-          "detailedForecast": "W winds 5 to 10 kt. Seas 1 to 2 ft in the evening, then 1 foot or less."
+          "name": "Fri",
+          "detailedForecast": "W winds around 5 kt. Seas 1 foot or less."
         },
         {
           "number": 10,
-          "name": "Fri",
-          "detailedForecast": "W winds 5 to 10 kt. Seas 1 foot or less."
-        },
-        {
-          "number": 11,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Seas 1 foot or less, then 1 to 2 ft after midnight."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Seas 1 foot or less, then around 2 ft after midnight."
         }
       ],
       "forecast": null
@@ -132,63 +122,58 @@
     "ANZ454": {
       "source": "https://api.weather.gov/zones/forecast/ANZ454/forecast",
       "ok": true,
-      "issued": "2026-12-27T20:00:00-05:00",
-      "updated": "2026-12-27T20:00:00-05:00",
+      "issued": "2026-12-28T04:01:00-05:00",
+      "updated": "2026-12-28T04:01:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 10 to 15 kt with gusts up to 20 kt, increasing to 25 to 35 kt. Seas 2 to 3 ft, building to 4 to 6 ft after midnight. Wave Detail: SE 3 ft at 9 seconds, becoming NE 5 ft at 9 seconds. A chance of rain early this evening, then rain late this evening and overnight."
+          "name": "Today",
+          "detailedForecast": "E winds 30 to 40 kt, becoming NW around 30 kt late. Gusts up to 55 kt this morning. Seas 7 to 10 ft, building to 9 to 12 ft this afternoon. Wave Detail: SE 10 ft at 9 seconds and E 9 ft at 6 seconds, becoming SE 12 ft at 10 seconds. Rain, mainly this morning."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "NE winds 30 to 40 kt with gusts up to 50 kt, becoming NW 25 to 30 kt with gusts up to 40 kt in the afternoon. Seas 7 to 10 ft, building to 9 to 13 ft in the afternoon. Wave Detail: E 10 ft at 9 seconds, becoming SE 10 ft at 10 seconds and NW 2 ft at 4 seconds. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 25 to 30 kt with gusts up to 45 kt. Seas 8 to 11 ft. Wave Detail: E 10 ft at 10 seconds and NW 6 ft at 5 seconds. Rain likely in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 30 to 35 kt, diminishing to 25 to 30 kt after midnight. Seas 8 to 11 ft. Wave Detail: E 10 ft at 10 seconds and NW 6 ft at 5 seconds. A chance of rain in the evening."
+          "name": "Tue",
+          "detailedForecast": "W winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt in the afternoon. Seas 5 to 8 ft, subsiding to 4 to 6 ft in the afternoon. Wave Detail: E 6 ft at 11 seconds and NW 5 ft at 5 seconds, becoming E 4 ft at 11 seconds and NW 3 ft at 5 seconds."
         },
         {
           "number": 4,
-          "name": "Tue",
-          "detailedForecast": "W winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt in the afternoon. Seas 5 to 8 ft, subsiding to 4 to 6 ft in the afternoon. Wave Detail: E 6 ft at 11 seconds and NW 5 ft at 5 seconds, becoming W 4 ft at 5 seconds and E 4 ft at 11 seconds."
+          "name": "Tue Night",
+          "detailedForecast": "W winds around 10 kt, increasing to 15 to 20 kt with gusts up to 25 kt after midnight. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 4 seconds and E 4 ft at 11 seconds. A chance of rain."
         },
         {
           "number": 5,
-          "name": "Tue Night",
-          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt, increasing to 20 to 25 kt with gusts up to 30 kt after midnight. Seas 4 to 6 ft. Wave Detail: W 4 ft at 4 seconds and E 4 ft at 11 seconds."
+          "name": "Wed",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Seas 4 to 6 ft. Wave Detail: NW 4 ft at 4 seconds and E 3 ft at 12 seconds."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "W winds 20 to 25 kt with gusts up to 30 kt. Seas 4 to 6 ft. Wave Detail: W 5 ft at 4 seconds and E 3 ft at 13 seconds."
+          "name": "Wed Night",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 4 seconds and E 3 ft at 11 seconds."
         },
         {
           "number": 7,
-          "name": "Wed Night",
-          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Seas 3 to 5 ft."
+          "name": "Thu",
+          "detailedForecast": "NW winds 10 to 15 kt, diminishing to 5 to 10 kt in the afternoon. Seas 2 to 4 ft."
         },
         {
           "number": 8,
-          "name": "Thu",
-          "detailedForecast": "NW winds 10 to 15 kt. Seas 2 to 4 ft."
+          "name": "Thu Night",
+          "detailedForecast": "NW winds 5 to 10 kt. Seas 2 to 3 ft."
         },
         {
           "number": 9,
-          "name": "Thu Night",
-          "detailedForecast": "W winds 5 to 10 kt. Seas 2 to 3 ft."
-        },
-        {
-          "number": 10,
           "name": "Fri",
           "detailedForecast": "W winds 5 to 10 kt. Seas 2 to 3 ft."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Seas 2 to 3 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Seas 2 to 4 ft."
         }
       ],
       "forecast": null
@@ -196,63 +181,58 @@
     "ANZ455": {
       "source": "https://api.weather.gov/zones/forecast/ANZ455/forecast",
       "ok": true,
-      "issued": "2026-12-27T20:00:00-05:00",
-      "updated": "2026-12-27T20:00:00-05:00",
+      "issued": "2026-12-28T04:01:00-05:00",
+      "updated": "2026-12-28T04:01:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 10 to 15 kt with gusts up to 20 kt, increasing to 25 to 30 kt with gusts up to 40 kt. Seas 2 to 3 ft, building to 4 to 6 ft after midnight. Wave Detail: SE 3 ft at 10 seconds, becoming E 6 ft at 9 seconds. A chance of rain early this evening, then rain late this evening and overnight."
+          "name": "Today",
+          "detailedForecast": "E winds 35 to 40 kt, becoming SE 30 to 35 kt late this morning, then becoming NE 25 to 30 kt early this afternoon, becoming NW 30 to 35 kt late. Seas 7 to 10 ft, building to 9 to 12 ft this afternoon. Wave Detail: SE 10 ft at 9 seconds and E 8 ft at 6 seconds, becoming SE 12 ft at 10 seconds and N 3 ft at 4 seconds. Rain, mainly this morning."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "E winds 25 to 35 kt with gusts up to 50 kt, becoming NW 25 to 30 kt with gusts up to 40 kt in the afternoon. Seas 8 to 11 ft, building to 10 to 13 ft in the afternoon. Wave Detail: E 11 ft at 9 seconds, becoming SE 11 ft at 10 seconds and NW 2 ft at 5 seconds. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 25 to 35 kt. Seas 8 to 11 ft. Wave Detail: E 10 ft at 10 seconds and NW 6 ft at 6 seconds. Rain likely in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 30 to 35 kt, becoming W 25 to 30 kt after midnight. Seas 9 to 12 ft, subsiding to 7 to 10 ft after midnight. Wave Detail: E 10 ft at 10 seconds and NW 6 ft at 5 seconds, becoming E 8 ft at 11 seconds and NW 6 ft at 6 seconds. A chance of rain in the evening."
+          "name": "Tue",
+          "detailedForecast": "W winds 15 to 20 kt, diminishing to 10 to 15 kt in the afternoon. Seas 5 to 8 ft, subsiding to 4 to 5 ft in the afternoon. Wave Detail: E 6 ft at 11 seconds and NW 5 ft at 6 seconds, becoming E 4 ft at 11 seconds and NW 3 ft at 5 seconds."
         },
         {
           "number": 4,
-          "name": "Tue",
-          "detailedForecast": "W winds 20 to 25 kt with gusts up to 30 kt, diminishing to 10 to 15 kt with gusts up to 20 kt in the afternoon. Seas 5 to 8 ft, subsiding to 4 to 6 ft in the afternoon. Wave Detail: E 6 ft at 11 seconds and NW 5 ft at 6 seconds, becoming W 4 ft at 5 seconds and E 4 ft at 11 seconds."
+          "name": "Tue Night",
+          "detailedForecast": "W winds 5 to 10 kt, increasing to 15 to 20 kt with gusts up to 25 kt after midnight. Seas 3 to 5 ft. Wave Detail: E 4 ft at 11 seconds and NW 3 ft at 5 seconds. A chance of rain."
         },
         {
           "number": 5,
-          "name": "Tue Night",
-          "detailedForecast": "W winds 10 to 15 kt, increasing to 20 to 25 kt after midnight. Seas 4 to 6 ft. Wave Detail: NW 4 ft at 4 seconds and E 4 ft at 11 seconds."
+          "name": "Wed",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Seas 4 to 5 ft. Wave Detail: NW 4 ft at 4 seconds and E 3 ft at 12 seconds."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "W winds 20 to 25 kt, diminishing to 15 to 20 kt in the afternoon. Seas 4 to 6 ft. Wave Detail: NW 4 ft at 4 seconds and E 3 ft at 13 seconds."
+          "name": "Wed Night",
+          "detailedForecast": "NW winds 15 to 20 kt, diminishing to 10 to 15 kt after midnight. Seas 3 to 5 ft. Wave Detail: NW 4 ft at 4 seconds and E 3 ft at 11 seconds."
         },
         {
           "number": 7,
-          "name": "Wed Night",
-          "detailedForecast": "NW winds 15 to 20 kt, diminishing to 10 to 15 kt after midnight. Seas 3 to 5 ft."
-        },
-        {
-          "number": 8,
           "name": "Thu",
           "detailedForecast": "NW winds 10 to 15 kt, diminishing to 5 to 10 kt in the afternoon. Seas 2 to 4 ft."
         },
         {
-          "number": 9,
+          "number": 8,
           "name": "Thu Night",
-          "detailedForecast": "W winds 5 to 10 kt. Seas 2 to 3 ft."
+          "detailedForecast": "NW winds 5 to 10 kt. Seas 2 to 3 ft."
         },
         {
-          "number": 10,
+          "number": 9,
           "name": "Fri",
           "detailedForecast": "W winds 5 to 10 kt. Seas 2 to 3 ft."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Seas 2 to 4 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Seas 2 to 4 ft."
         }
       ],
       "forecast": null
@@ -260,63 +240,58 @@
     "ANZ630": {
       "source": "https://api.weather.gov/zones/forecast/ANZ630/forecast",
       "ok": true,
-      "issued": "2026-12-27T18:53:00-05:00",
-      "updated": "2026-12-27T18:53:00-05:00",
+      "issued": "2026-12-28T04:22:00-05:00",
+      "updated": "2026-12-28T04:22:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 10 to 15 kt with gusts up to 20 kt, increasing to 30 to 35 kt with gusts up to 40 kt. Waves 3 to 4 ft, occasionally to 5 ft. Rain."
+          "name": "Today",
+          "detailedForecast": "NE winds 25 to 30 kt with gusts up to 40 kt, becoming N 30 to 35 kt with gusts up to 45 kt late this morning, then becoming NW 40 to 45 kt with gusts up to 55 kt this afternoon. Waves 5 to 6 ft, occasionally to 8 ft. Showers with a slight chance of tstms early this morning, then showers late this morning and afternoon."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "N winds 35 to 40 kt. Gusts up to 45 kt, increasing to 50 kt in the late morning and afternoon. Waves 5 to 6 ft, occasionally to 8 ft. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 35 to 40 kt with gusts up to 50 kt, becoming W 20 to 25 kt with gusts up to 30 kt in the late evening and overnight. Waves 5 to 6 ft, occasionally to 8 ft, subsiding to 3 to 4 ft, occasionally to 5 ft after midnight. Showers likely early in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 30 to 35 kt with gusts up to 45 kt, diminishing to 25 to 30 kt with gusts up to 35 kt after midnight. Waves 4 to 5 ft, occasionally to 6 ft."
-        },
-        {
-          "number": 4,
           "name": "Tue",
           "detailedForecast": "W winds 15 to 20 kt with gusts up to 25 kt, becoming SW 5 to 10 kt with gusts up to 15 kt in the afternoon. Waves 2 to 3 ft."
         },
         {
-          "number": 5,
+          "number": 4,
           "name": "Tue Night",
-          "detailedForecast": "W winds 15 to 20 kt, becoming NW 20 to 25 kt after midnight. Gusts up to 30 kt. Waves 1 to 2 ft, building to 3 to 4 ft, occasionally to 5 ft after midnight."
+          "detailedForecast": "W winds 10 to 15 kt, becoming NW 15 to 20 kt with gusts up to 25 kt after midnight. Waves 1 to 2 ft, building to 3 to 4 ft, occasionally to 5 ft after midnight. A chance of showers in the evening."
+        },
+        {
+          "number": 5,
+          "name": "Wed",
+          "detailedForecast": "NW winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to 3 ft."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "NW winds 20 to 25 kt, diminishing to 15 to 20 kt in the afternoon. Gusts up to 30 kt. Waves 2 to 3 ft."
-        },
-        {
-          "number": 7,
           "name": "Wed Night",
           "detailedForecast": "NW winds 10 to 15 kt with gusts up to 20 kt. Waves 1 to 2 ft."
         },
         {
-          "number": 8,
+          "number": 7,
           "name": "Thu",
-          "detailedForecast": "NW winds 5 to 10 kt. Gusts up to 15 kt in the morning. Waves 1 foot."
+          "detailedForecast": "NW winds 10 to 15 kt, diminishing to 5 to 10 kt in the afternoon. Waves 1 foot."
+        },
+        {
+          "number": 8,
+          "name": "Thu Night",
+          "detailedForecast": "W winds 5 kt. Waves 1 foot."
         },
         {
           "number": 9,
-          "name": "Thu Night",
-          "detailedForecast": "W winds 5 to 10 kt. Waves 1 foot."
+          "name": "Fri",
+          "detailedForecast": "W winds 5 kt. Waves 1 foot."
         },
         {
           "number": 10,
-          "name": "Fri",
-          "detailedForecast": "W winds 5 to 10 kt. Waves 1 foot."
-        },
-        {
-          "number": 11,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Waves 2 to 3 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Waves 2 to 3 ft. Winds and waves higher in and near tstms."
         }
       ],
       "forecast": null
@@ -324,63 +299,58 @@
     "ANZ631": {
       "source": "https://api.weather.gov/zones/forecast/ANZ631/forecast",
       "ok": true,
-      "issued": "2026-12-27T18:53:00-05:00",
-      "updated": "2026-12-27T18:53:00-05:00",
+      "issued": "2026-12-28T04:22:00-05:00",
+      "updated": "2026-12-28T04:22:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 10 to 15 kt with gusts up to 20 kt, increasing to 25 to 30 kt with gusts up to 40 kt. Waves 2 to 3 ft, building to 4 to 5 ft, occasionally to 6 ft after midnight. Rain."
+          "name": "Today",
+          "detailedForecast": "NE winds 25 to 30 kt with gusts up to 35 kt, becoming S early this morning, then becoming NW 35 to 40 kt with gusts up to 55 kt late this morning and afternoon. Waves 5 to 6 ft, occasionally to 8 ft. Showers with a slight chance of tstms early this morning, then showers likely late this morning and afternoon."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "N winds 25 to 30 kt with gusts up to 40 kt, becoming NW 35 to 40 kt with gusts up to 50 kt in the late morning and afternoon. Waves 5 to 6 ft, occasionally to 8 ft. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 30 to 35 kt with gusts up to 45 kt, becoming W 15 to 20 kt with gusts up to 30 kt. Waves 5 to 6 ft, occasionally to 8 ft, subsiding to 3 to 4 ft, occasionally to 5 ft after midnight. Showers likely early in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 30 to 35 kt with gusts up to 40 kt, diminishing to 20 to 25 kt with gusts up to 30 kt after midnight. Waves 5 to 6 ft, occasionally to 8 ft, subsiding to 3 to 4 ft, occasionally to 5 ft after midnight."
-        },
-        {
-          "number": 4,
           "name": "Tue",
           "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt, becoming SW 5 to 10 kt in the afternoon. Waves 2 to 3 ft."
         },
         {
-          "number": 5,
+          "number": 4,
           "name": "Tue Night",
-          "detailedForecast": "W winds 10 to 15 kt, increasing to 15 to 20 kt after midnight. Gusts up to 25 kt. Waves 3 to 4 ft, occasionally to 5 ft."
+          "detailedForecast": "W winds 10 to 15 kt, becoming NW 15 to 20 kt after midnight. Waves 3 to 4 ft, occasionally to 5 ft. A chance of showers in the evening."
+        },
+        {
+          "number": 5,
+          "name": "Wed",
+          "detailedForecast": "NW winds 15 to 20 kt, diminishing to 10 to 15 kt in the afternoon. Waves 2 to 3 ft."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "W winds 15 to 20 kt, diminishing to 10 to 15 kt in the afternoon. Gusts up to 25 kt. Waves 2 to 3 ft."
-        },
-        {
-          "number": 7,
           "name": "Wed Night",
           "detailedForecast": "NW winds 10 to 15 kt. Waves 1 to 2 ft."
         },
         {
-          "number": 8,
+          "number": 7,
           "name": "Thu",
-          "detailedForecast": "NW winds 5 to 10 kt. Waves 1 foot."
+          "detailedForecast": "NW winds 5 to 10 kt. Gusts up to 15 kt in the morning. Waves 1 foot."
         },
         {
-          "number": 9,
+          "number": 8,
           "name": "Thu Night",
           "detailedForecast": "W winds 5 kt. Waves 1 foot."
         },
         {
-          "number": 10,
+          "number": 9,
           "name": "Fri",
           "detailedForecast": "W winds 5 kt. Waves 1 foot."
         },
         {
-          "number": 11,
+          "number": 10,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt. Gusts up to 15 kt after midnight. Waves 2 to 3 ft."
+          "detailedForecast": "NW winds 5 to 10 kt, becoming N 10 to 15 kt after midnight. Waves 2 to 3 ft. Winds and waves higher in and near tstms."
         }
       ],
       "forecast": null
@@ -388,63 +358,58 @@
     "ANZ632": {
       "source": "https://api.weather.gov/zones/forecast/ANZ632/forecast",
       "ok": true,
-      "issued": "2026-12-27T18:53:00-05:00",
-      "updated": "2026-12-27T18:53:00-05:00",
+      "issued": "2026-12-28T04:22:00-05:00",
+      "updated": "2026-12-28T04:22:00-05:00",
       "periods": [
         {
           "number": 1,
-          "name": "Tonight",
-          "detailedForecast": "NE winds 15 to 20 kt with gusts up to 25 kt, increasing to 25 to 30 kt with gusts up to 35 kt. Waves 4 to 5 ft, occasionally to 6 ft. Rain."
+          "name": "Today",
+          "detailedForecast": "E winds 20 to 25 kt with gusts up to 30 kt, becoming SW 25 to 30 kt early this morning, then becoming NW 35 to 40 kt with gusts up to 50 kt late this morning and afternoon. Waves 5 to 6 ft, occasionally to 8 ft. Showers with a slight chance of tstms early this morning, then showers late this morning and afternoon."
         },
         {
           "number": 2,
-          "name": "Mon",
-          "detailedForecast": "N winds 25 to 30 kt with gusts up to 40 kt, becoming NW 35 to 40 kt with gusts up to 50 kt in the late morning and afternoon. Waves 5 to 6 ft, occasionally to 8 ft. Rain."
+          "name": "Tonight",
+          "detailedForecast": "NW winds 30 to 35 kt with gusts up to 45 kt, becoming W 15 to 20 kt with gusts up to 25 kt. Waves 4 to 5 ft, occasionally to 6 ft, subsiding to 2 to 3 ft after midnight. A chance of showers early in the evening."
         },
         {
           "number": 3,
-          "name": "Mon Night",
-          "detailedForecast": "NW winds 25 to 30 kt with gusts up to 40 kt, becoming W 20 to 25 kt with gusts up to 30 kt after midnight. Waves 4 to 5 ft, occasionally to 6 ft, subsiding to 2 to 3 ft after midnight."
+          "name": "Tue",
+          "detailedForecast": "W winds 10 to 15 kt with gusts up to 20 kt, becoming SW 5 to 10 kt in the afternoon. Waves 2 to 3 ft."
         },
         {
           "number": 4,
-          "name": "Tue",
-          "detailedForecast": "W winds 10 to 15 kt, becoming SW 5 to 10 kt in the afternoon. Gusts up to 20 kt. Waves 2 to 3 ft."
+          "name": "Tue Night",
+          "detailedForecast": "W winds 10 to 15 kt, increasing to 15 to 20 kt after midnight. Waves 2 to 3 ft."
         },
         {
           "number": 5,
-          "name": "Tue Night",
-          "detailedForecast": "W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to 3 ft."
+          "name": "Wed",
+          "detailedForecast": "W winds 15 to 20 kt, diminishing to 10 to 15 kt in the afternoon. Waves 2 to 3 ft."
         },
         {
           "number": 6,
-          "name": "Wed",
-          "detailedForecast": "W winds 15 to 20 kt, diminishing to 10 to 15 kt in the afternoon. Gusts up to 25 kt. Waves 2 to 3 ft."
-        },
-        {
-          "number": 7,
           "name": "Wed Night",
           "detailedForecast": "NW winds 10 to 15 kt, diminishing to 5 to 10 kt after midnight. Waves 1 to 2 ft."
         },
         {
-          "number": 8,
+          "number": 7,
           "name": "Thu",
-          "detailedForecast": "NW winds 5 to 10 kt. Waves 1 foot."
+          "detailedForecast": "NW winds 5 to 10 kt. Gusts up to 15 kt in the morning. Waves 1 foot."
+        },
+        {
+          "number": 8,
+          "name": "Thu Night",
+          "detailedForecast": "W winds 5 kt. Waves 1 foot."
         },
         {
           "number": 9,
-          "name": "Thu Night",
-          "detailedForecast": "W winds 5 kt, increasing to 5 to 10 kt after midnight. Waves 1 foot."
+          "name": "Fri",
+          "detailedForecast": "W winds 5 kt. Waves 1 foot."
         },
         {
           "number": 10,
-          "name": "Fri",
-          "detailedForecast": "W winds 5 to 10 kt. Waves 1 foot."
-        },
-        {
-          "number": 11,
           "name": "Fri Night",
-          "detailedForecast": "NW winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Waves 1 to 2 ft, building to 3 to 4 ft, occasionally to 5 ft after midnight."
+          "detailedForecast": "NW winds 5 to 10 kt, increasing to 10 to 15 kt after midnight. Waves 1 to 2 ft, building to 3 to 4 ft, occasionally to 5 ft after midnight. Winds and waves higher in and near tstms."
         }
       ],
       "forecast": null
@@ -455,31 +420,38 @@
     "source": "https://api.weather.gov/alerts/active?area=DE",
     "items": [
       {
+        "event": "Wind Advisory",
+        "headline": "Wind Advisory issued December 28 at 6:03AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+        "area": "New Castle; Kent; Inland Sussex; Kent; Queen Anne's; Talbot; Caroline; Somerset; Middlesex; Western Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Southeastern Burlington; Delaware; Philadelphia; Eastern Chester; Eastern Montgomery; Lower Bucks",
+        "expires": "2026-12-28T19:00:00-05:00",
+        "url": "http://www.weather.gov"
+      },
+      {
+        "event": "High Wind Warning",
+        "headline": "High Wind Warning issued December 28 at 6:03AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
+        "area": "Delaware Beaches",
+        "expires": "2026-12-28T19:00:00-05:00",
+        "url": "http://www.weather.gov"
+      },
+      {
         "event": "Coastal Flood Advisory",
-        "headline": "Coastal Flood Advisory issued December 27 at 7:33PM EST until December 28 at 3:00PM EST by NWS Mount Holly NJ",
+        "headline": "Coastal Flood Advisory issued December 28 at 4:10AM EST until December 28 at 3:00PM EST by NWS Mount Holly NJ",
         "area": "New Castle; Salem",
-        "expires": "2026-12-28T09:00:00-05:00",
+        "expires": "2026-12-28T15:00:00-05:00",
         "url": "http://www.weather.gov"
       },
       {
         "event": "Coastal Flood Warning",
-        "headline": "Coastal Flood Warning issued December 27 at 7:33PM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
+        "headline": "Coastal Flood Warning issued December 28 at 4:10AM EST until December 28 at 5:00PM EST by NWS Mount Holly NJ",
         "area": "Kent; Inland Sussex; Delaware Beaches",
-        "expires": "2026-12-28T09:00:00-05:00",
+        "expires": "2026-12-28T17:00:00-05:00",
         "url": "http://www.weather.gov"
       },
       {
         "event": "Flood Watch",
-        "headline": "Flood Watch issued December 27 at 1:11PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
+        "headline": "Flood Watch issued December 28 at 1:23AM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
         "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
-        "expires": "2026-12-28T01:15:00-05:00",
-        "url": "http://www.weather.gov"
-      },
-      {
-        "event": "Wind Advisory",
-        "headline": "Wind Advisory issued December 27 at 1:10PM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-        "area": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Somerset; Middlesex; Western Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Southeastern Burlington; Delaware; Philadelphia; Eastern Chester; Eastern Montgomery; Lower Bucks",
-        "expires": "2026-12-28T02:15:00-05:00",
+        "expires": "2026-12-28T17:00:00-05:00",
         "url": "http://www.weather.gov"
       }
     ]
@@ -492,7 +464,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 28 00 20  70  9.0 11.0    MM    MM    MM  MM 1019.7    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 28 10 40  60 17.0 21.0    MM    MM    MM  MM  995.2    MM    MM    MM   MM   MM    MM"
     },
     "44014": {
       "ok": true,
@@ -501,7 +473,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 28 00 30  MM   MM   MM    MM    MM    MM  MM     MM    MM  15.1    MM   MM   MM    MM"
+      "latest": "2026 12 28 10 40  MM   MM   MM    MM    MM    MM  MM     MM    MM  15.4    MM   MM   MM    MM"
     },
     "44025": {
       "ok": true,
@@ -510,7 +482,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 28 00 10  MM   MM   MM   0.9     9   4.1 151     MM    MM  11.0    MM   MM   MM    MM"
+      "latest": "2026 12 28 10 10  MM   MM   MM   2.6     6   5.2  63     MM    MM    MM    MM   MM   MM    MM"
     },
     "LWSD1": {
       "ok": true,
@@ -519,7 +491,7 @@
         "#YY  MM DD hh mm WDIR WSPD GST  WVHT   DPD   APD MWD   PRES  ATMP  WTMP  DEWP  VIS PTDY  TIDE",
         "#yr  mo dy hr mn degT m/s  m/s     m   sec   sec degT   hPa  degC  degC  degC  nmi  hPa    ft"
       ],
-      "latest": "2026 12 28 00 18  60  8.8  9.8    MM    MM    MM  MM     MM    MM    MM    MM   MM   MM    MM"
+      "latest": "2026 12 28 10 30  50 18.0 22.7    MM    MM    MM  MM  999.3  11.9   9.6    MM   MM   MM    MM"
     }
   },
   "marine_alerts": {
@@ -528,9 +500,9 @@
       "items": [
         {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+          "headline": "Storm Warning issued December 28 at 1:25AM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
           "severity": "Severe",
-          "expires": "2026-12-28T02:15:00-05:00",
+          "expires": "2026-12-28T17:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -541,9 +513,9 @@
       "items": [
         {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+          "headline": "Storm Warning issued December 28 at 1:25AM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
           "severity": "Severe",
-          "expires": "2026-12-28T02:15:00-05:00",
+          "expires": "2026-12-28T17:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -554,9 +526,9 @@
       "items": [
         {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+          "headline": "Storm Warning issued December 28 at 1:25AM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
           "severity": "Severe",
-          "expires": "2026-12-28T02:15:00-05:00",
+          "expires": "2026-12-28T17:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -567,9 +539,9 @@
       "items": [
         {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 1:01PM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
+          "headline": "Storm Warning issued December 28 at 1:25AM EST until December 29 at 12:00AM EST by NWS Mount Holly NJ",
           "severity": "Severe",
-          "expires": "2026-12-28T02:15:00-05:00",
+          "expires": "2026-12-28T17:00:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -579,17 +551,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Small Craft Advisory",
-          "headline": "Small Craft Advisory issued December 27 at 6:50PM EST until December 28 at 4:00AM EST by NWS Wakefield VA",
-          "severity": "Minor",
-          "expires": "2026-12-28T03:00:00-05:00",
-          "url": "http://www.weather.gov"
-        },
-        {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 6:50PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+          "headline": "Storm Warning issued December 28 at 3:38AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
           "severity": "Severe",
-          "expires": "2026-12-28T03:00:00-05:00",
+          "expires": "2026-12-28T11:45:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -599,17 +564,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Small Craft Advisory",
-          "headline": "Small Craft Advisory issued December 27 at 6:50PM EST until December 28 at 4:00AM EST by NWS Wakefield VA",
-          "severity": "Minor",
-          "expires": "2026-12-28T03:00:00-05:00",
-          "url": "http://www.weather.gov"
-        },
-        {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 6:50PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+          "headline": "Storm Warning issued December 28 at 3:38AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
           "severity": "Severe",
-          "expires": "2026-12-28T03:00:00-05:00",
+          "expires": "2026-12-28T11:45:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
@@ -619,17 +577,10 @@
       "ok": true,
       "items": [
         {
-          "event": "Small Craft Advisory",
-          "headline": "Small Craft Advisory issued December 27 at 6:50PM EST until December 28 at 4:00AM EST by NWS Wakefield VA",
-          "severity": "Minor",
-          "expires": "2026-12-28T03:00:00-05:00",
-          "url": "http://www.weather.gov"
-        },
-        {
           "event": "Storm Warning",
-          "headline": "Storm Warning issued December 27 at 6:50PM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
+          "headline": "Storm Warning issued December 28 at 3:38AM EST until December 28 at 7:00PM EST by NWS Wakefield VA",
           "severity": "Severe",
-          "expires": "2026-12-28T03:00:00-05:00",
+          "expires": "2026-12-28T11:45:00-05:00",
           "url": "http://www.weather.gov"
         }
       ],
